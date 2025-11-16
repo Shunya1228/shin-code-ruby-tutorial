@@ -98,3 +98,19 @@ ul li p {
     display: flex;
     margin-top: 10px;
 }
+
+.video-link {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.video-link a {
+    color: #007bff;
+    text-decoration: underline;
+    font-size: 16px;
+}
+
+.video-link a:hover {
+    color: #0056b3;
+    text-decoration: none;
+}
